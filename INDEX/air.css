@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-box {
+    display: flex;
+    width: 850px;
+    height: 550px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.sidebar-blu {
+    width: 35%;
+    background: linear-gradient(135deg, #0052D4, #4364F7);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+}
+
+.sidebar-blu h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.sidebar-blu p {
+    font-size: 13px;
+    opacity: 0.9;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn-login {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: white;
+    color: #4364F7;
+}
+
+.form-white {
+    width: 65%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.toggle-group {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.toggle-btn {
+    background: #eeeeee;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #555;
+}
+
+.toggle-btn.active {
+    background: #4364F7;
+    color: white;
+    border-radius: 4px 0 0 4px;
+}
+
+.toggle-btn:not(.active) {
+    border-radius: 0 4px 4px 0;
+}
+
+.form-white h3 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 22px;
+    text-transform: capitalize;
+}
+
+.input-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px; 
+}
+
+.input-container input, 
+.input-container select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-container input:focus, 
+.input-container select:focus {
+    border-color: #4364F7;
+}
